@@ -1,0 +1,217 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* fundo do site */
+body {
+    background-color: #f7f9f6;
+}
+
+
+#main {
+    position: relative;
+    width: 100%;
+}
+
+/* Barra de navegação */
+#navbar {
+    background-color: #0f5a36;
+    height: 62px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Nome da loja: jogadinha foi inspirado no seu site grande jogadaça fc*/
+.logo h1 {
+    color: #c6f135;
+    font-size: 26px;
+}
+
+/*  barra superior */
+.icones {
+    display: flex;
+    gap: 22px;
+    color: white;
+    font-size: 20px;
+}
+
+/* Ícone selecionado */
+.icones .ativo {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+/* Menu de opções */
+#menu {
+    position: absolute;
+    top: 72px;
+    right: 26px;
+    width: 340px;
+    background-color: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    z-index: 10;
+}
+
+/* Títulos das seções menu */
+#menu h4 {
+    color: #3a4b40;
+    margin: 12px 0;
+}
+
+/* Organização do menu */
+.item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 3px solid transparent;
+    border-radius: 10px;
+}
+
+/* Nome de cada opção  */
+.item h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Descrição  */
+.item p {
+    font-size: 14px;
+    color: #5a6a60;
+}
+
+
+.destaque {
+    border-color: #ff7a1a;
+}
+
+/*  ícones  */
+.icone {
+    width: 44px;
+    height: 44px;
+    background-color: #e9efe9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+/* Espaçamento título principal */
+#titulo {
+    padding: 50px 86px 40px;
+}
+
+/* texto título principal */
+#titulo h2 {
+    font-size: 30px;
+    color: #0a3d25;
+}
+
+
+#aviso {
+    margin: 0 86px;
+    padding: 22px 26px;
+    background-color: #eaf7d4;
+    border-left: 6px solid #c6f135;
+    border-radius: 14px;
+    line-height: 1.7;
+    color: #3d4f43;
+}
+
+/* Título Aviso */
+#aviso h3 {
+    color: #0f5a36;
+}
+
+#aviso a {
+    color: #0f5a36;
+    font-weight: bold;
+}
+
+/* Área dos atalhos e do banner */
+#total {
+    display: flex;
+    gap: 28px;
+    padding: 45px 86px;
+}
+
+ 
+#atalhos {
+    display: grid;
+    grid-template-columns: 200px 200px;
+    gap: 27px;
+}
+
+/* Cartões de produtos */
+.card {
+    height: 153px;
+    background-color: white;
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Nome dos produtos nos cartões */
+.card h3 {
+    font-size: 18px;
+}
+
+
+#banner {
+    position: relative;
+    flex: 1;
+    min-height: 333px;
+    padding: 50px 40px;
+    border-radius: 22px;
+    color: white;
+    background: linear-gradient(120deg, #0f5a36, #14703f 60%, #1f9a55);
+    overflow: hidden;
+}
+
+/* Texto do b */
+#banner p {
+    max-width: 320px;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+/* Título do b */
+#banner h2 {
+    max-width: 320px;
+    font-size: 40px;
+    margin: 10px 0 14px;
+}
+
+/* Botão do banner */
+#banner a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 16px;
+    background-color: #c6f135;
+    color: #0a3d25;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Bola Gigante */
+.bola {
+    position: absolute;
+    right: 90px;
+    bottom: 50px;
+    font-size: 120px;
+}
